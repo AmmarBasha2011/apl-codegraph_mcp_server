@@ -1,0 +1,20 @@
+{
+  "name": "codegraph_mcp_server",
+  "package": "codegraph-mcp-server",
+  "version": "1.0.0",
+  "title": "مكتبة codegraph_mcp_server — مكتبة codegraph_mcp للغة APL للغة APL",
+  "description": "مكتبة codegraph_mcp للغة APL. كلمات عربية للغة APL تلف حزمة codegraph_mcp.",
+  "entry": "codegraph_mcp_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "codegraph-mcp-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "codegraph_mcp_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-codegraph_mcp_server"
+}
